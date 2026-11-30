@@ -152,18 +152,34 @@ export default function Home() {
             <span className={styles.releaseArrow} aria-hidden="true">→</span>
           </Link>
           <div className={styles.releaseLink}>
-            <span className={styles.releaseBadge}>{translate({
-              id: 'forge.home.desktopRelease.badge', message: 'New: v{version}'
-            }, {version: platformVersions.desktop})}</span>
-            <span className={styles.releaseCopy}>
+            <span className={styles.releaseBadge}>v1.6.66</span>
+            <div className={styles.releaseCopy}>
               <strong>{translate({
-                id: 'forge.home.release1648.title', message: 'Live symmetry, Vertex Slide & more'
+                id: 'forge.home.release1666.title', message: 'What’s new'
               })}</strong>
-              <span>{translate({
-                id: 'forge.home.release1648.summary',
-                message: 'Live symmetry for Grab Brush, Loop Cut, Extrude, Inset, Offset and Bevel, plus Vertex Slide, Grab Brush with subdivision, and bug fixes.'
-              })}</span>
-            </span>
+              <ul className={styles.releasePoints}>
+                <li>{translate({
+                  id: 'forge.home.release1666.selectPath',
+                  message: 'Use Select Path to select a route between two vertices, edges, or faces on the same mesh.'
+                })}</li>
+                <li>{translate({
+                  id: 'forge.home.release1666.mergeAndBevel',
+                  message: 'Merge vertices at the first selection, the center, or the last selection. Edge Bevel now rounds the corners of open rims while keeping the opening intact.'
+                })}</li>
+                <li>{translate({
+                  id: 'forge.home.release1666.interface',
+                  message: 'Adjust Interface Scale from 70% to 100%. Customized toolbars fit more controls on narrow screens and put extra tools in the overflow menu.'
+                })}</li>
+                <li>{translate({
+                  id: 'forge.home.release1666.trackpad',
+                  message: 'Pinch to zoom more smoothly with a hardware trackpad on iPad.'
+                })}</li>
+                <li>{translate({
+                  id: 'forge.home.release1666.bugFixes',
+                  message: 'General bug fixes.'
+                })}</li>
+              </ul>
+            </div>
           </div>
           <div className={styles.actions}><a className={styles.primary} href="#get-forge">{translate({
                 id: 'forge.home.get',

@@ -194,14 +194,23 @@
   "forge.home.release16.summary": {
     "message": "Nichtdestruktive Boolesche Operationen, Greifpinsel, Malebenen, Szenen und mehr."
   },
-  "forge.home.desktopRelease.badge": {
-    "message": "Neu: v{version}"
+  "forge.home.release1666.title": {
+    "message": "Das ist neu"
   },
-  "forge.home.release1648.title": {
-    "message": "Live-Symmetrie, Scheitelpunkte verschieben und mehr"
+  "forge.home.release1666.selectPath": {
+    "message": "Wähle mit „Pfad auswählen“ einen Pfad zwischen zwei Scheitelpunkten, Kanten oder Flächen desselben Meshs."
   },
-  "forge.home.release1648.summary": {
-    "message": "Live-Symmetrie für Greifpinsel, Schleifenschnitt, Extrudieren, Inset, Versatz und Fase. Dazu kommen das Verschieben von Scheitelpunkten, Greifpinsel mit Unterteilung und Fehlerbehebungen."
+  "forge.home.release1666.mergeAndBevel": {
+    "message": "Führe Scheitelpunkte am zuerst ausgewählten Punkt, in der Mitte oder am zuletzt ausgewählten Punkt zusammen. Die Kantenfase rundet jetzt die Ecken offener Ränder ab und erhält dabei die Öffnung."
+  },
+  "forge.home.release1666.interface": {
+    "message": "Passe die Oberflächenskalierung von 70 % bis 100 % an. Angepasste Symbolleisten zeigen auf schmalen Bildschirmen mehr Steuerelemente und verschieben weitere Werkzeuge ins Überlaufmenü."
+  },
+  "forge.home.release1666.trackpad": {
+    "message": "Zoome auf dem iPad flüssiger mit der Zwei-Finger-Geste auf einem angeschlossenen Trackpad."
+  },
+  "forge.home.release1666.bugFixes": {
+    "message": "Allgemeine Fehlerbehebungen."
   },
   "forge.home.get": {
     "message": "Forge herunterladen"

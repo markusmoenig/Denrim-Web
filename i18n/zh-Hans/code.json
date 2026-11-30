@@ -194,14 +194,23 @@
   "forge.home.release16.summary": {
     "message": "非破坏性布尔运算、抓取笔刷、图层绘制、场景及更多功能。"
   },
-  "forge.home.desktopRelease.badge": {
-    "message": "新版本 v{version}"
+  "forge.home.release1666.title": {
+    "message": "新功能"
   },
-  "forge.home.release1648.title": {
-    "message": "实时对称、顶点滑移及更多"
+  "forge.home.release1666.selectPath": {
+    "message": "使用“选择路径”，可以在同一网格的两个顶点、边或面之间选择一条路径。"
   },
-  "forge.home.release1648.summary": {
-    "message": "抓取笔刷、循环切割、挤压、内插、偏移和斜角支持实时对称。还包括顶点滑移、细分状态下使用抓取笔刷，以及错误修复。"
+  "forge.home.release1666.mergeAndBevel": {
+    "message": "可将顶点合并到第一个选中的顶点、中心或最后一个选中的顶点。边倒角现在可以在保留开口的同时，将开口边缘的拐角变圆。"
+  },
+  "forge.home.release1666.interface": {
+    "message": "可将界面缩放比例从 70% 调整到 100%。自定义工具栏在窄屏上可显示更多控件，放不下的工具会移到更多菜单中。"
+  },
+  "forge.home.release1666.trackpad": {
+    "message": "在 iPad 的实体触控板上用双指捏合时，缩放更加平滑。"
+  },
+  "forge.home.release1666.bugFixes": {
+    "message": "常规错误修复。"
   },
   "forge.home.get": {
     "message": "获取 Forge"

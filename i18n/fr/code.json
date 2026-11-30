@@ -194,14 +194,23 @@
   "forge.home.release16.summary": {
     "message": "Opérations booléennes non destructives, pinceau de saisie, peinture par calques, scènes et bien plus."
   },
-  "forge.home.desktopRelease.badge": {
-    "message": "Nouveau : v{version}"
+  "forge.home.release1666.title": {
+    "message": "Nouveautés"
   },
-  "forge.home.release1648.title": {
-    "message": "Symétrie en direct, Glissement de sommets et plus"
+  "forge.home.release1666.selectPath": {
+    "message": "Utilisez Sélectionner un chemin pour sélectionner un trajet entre deux sommets, arêtes ou faces du même maillage."
   },
-  "forge.home.release1648.summary": {
-    "message": "Symétrie en direct pour le pinceau de saisie, la coupe en boucle, Extruder, Inset, Décalage et Biseau, ainsi que le glissement de sommets, le pinceau de saisie avec subdivision et des corrections."
+  "forge.home.release1666.mergeAndBevel": {
+    "message": "Fusionnez les sommets au premier sommet sélectionné, au centre ou au dernier sommet sélectionné. Le biseau d’arêtes arrondit désormais les angles des contours ouverts tout en préservant l’ouverture."
+  },
+  "forge.home.release1666.interface": {
+    "message": "Ajustez l’échelle de l’interface de 70 % à 100 %. Les barres d’outils personnalisées affichent davantage de commandes sur les écrans étroits et placent les outils supplémentaires dans le menu de débordement."
+  },
+  "forge.home.release1666.trackpad": {
+    "message": "Zoomez plus fluidement en pinçant les doigts sur un trackpad physique connecté à l’iPad."
+  },
+  "forge.home.release1666.bugFixes": {
+    "message": "Corrections générales de bugs."
   },
   "forge.home.get": {
     "message": "Obtenir Forge"
