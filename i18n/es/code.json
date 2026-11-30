@@ -1,0 +1,353 @@
+{
+  "forge.desktop.metaTitle": {
+    "message": "Modelado 3D para Windows y Linux — Demo gratuita"
+  },
+  "forge.desktop.metaDescription": {
+    "message": "Descarga Denrim: Forge, un editor 3D para Windows y Linux. Prueba la demo gratuita. Desbloquea el guardado y la exportación en ambos sistemas por 14,99 USD, con instalaciones ilimitadas."
+  },
+  "forge.desktop.eyebrow": {
+    "message": "Crea en tu ordenador"
+  },
+  "forge.desktop.title": {
+    "message": "Forge para Windows y Linux"
+  },
+  "forge.desktop.lead": {
+    "message": "Descarga la demo gratuita y explora las herramientas de modelado de Forge. Cuando quieras, una sola compra desbloquea ambas plataformas."
+  },
+  "forge.desktop.demo": {
+    "message": "Descargar la demo"
+  },
+  "forge.desktop.buy": {
+    "message": "Desbloquear ambos por 14,99 USD"
+  },
+  "forge.desktop.try": {
+    "message": "Prueba Forge gratis"
+  },
+  "forge.desktop.choose": {
+    "message": "Elige tu descarga"
+  },
+  "forge.desktop.limits": {
+    "message": "En la demo están desactivados el guardado, la exportación y las subidas públicas. Todas las descargas son para equipos x86-64 (Intel o AMD de 64 bits)."
+  },
+  "forge.desktop.windowsInfo": {
+    "message": "Descarga el ZIP, descomprímelo y abre Forge."
+  },
+  "forge.desktop.windowsDownload": {
+    "message": "Descargar demo para Windows"
+  },
+  "forge.desktop.linuxInfo": {
+    "message": "Elige el paquete para Debian y Ubuntu o el archivo portátil."
+  },
+  "forge.desktop.debDownload": {
+    "message": "Descargar .deb para Linux"
+  },
+  "forge.desktop.archiveDownload": {
+    "message": "Descargar .tar.gz para Linux"
+  },
+  "forge.desktop.repository": {
+    "message": "Ver todas las descargas y las sumas SHA-256 en GitHub"
+  },
+  "forge.desktop.full": {
+    "message": "Pásate a la versión completa"
+  },
+  "forge.desktop.oneLicense": {
+    "message": "Una licencia para ambas plataformas"
+  },
+  "forge.desktop.purchaseBody": {
+    "message": "Desbloquea el guardado, la exportación y las subidas públicas en la demo que ya instalaste. La licencia de escritorio cubre Windows y Linux con instalaciones ilimitadas."
+  },
+  "forge.desktop.activation": {
+    "message": "Después de comprar en Polar, abre «Demo — Unlock» en Forge, introduce tu clave de licencia y selecciona «Activate License»."
+  },
+  "forge.desktop.appleSeparate": {
+    "message": "Las versiones para Mac y iPad se venden por separado en el App Store. Próximamente en Android."
+  },
+  "forge.desktop.once": {
+    "message": "Pago único · Instalaciones ilimitadas"
+  },
+  "forge.desktop.checkout": {
+    "message": "Desbloquear Forge Desktop"
+  },
+  "forge.desktop.license": {
+    "message": "¿Ya lo compraste? Busca tu licencia"
+  },
+  "forge.home.footerNav": {
+    "message": "Pie de página"
+  },
+  "forge.desktop.manual": {
+    "message": "Manual"
+  },
+  "forge.desktop.forum": {
+    "message": "Foro"
+  },
+  "forge.desktop.support": {
+    "message": "Soporte"
+  },
+  "forge.desktop.privacy": {
+    "message": "Privacidad"
+  },
+  "forge.gallery.dragon": {
+    "message": "Dragón pintado"
+  },
+  "forge.gallery.grab": {
+    "message": "Pincel de agarre"
+  },
+  "forge.gallery.ogre": {
+    "message": "Ogro pintado"
+  },
+  "forge.gallery.chest": {
+    "message": "Cofre del tesoro"
+  },
+  "forge.gallery.uv": {
+    "message": "Edición UV de un coche"
+  },
+  "forge.gallery.castle": {
+    "message": "Castillo impreso en 3D"
+  },
+  "forge.home.all": {
+    "message": "Todos los trabajos"
+  },
+  "forge.home.models": {
+    "message": "Modelos"
+  },
+  "forge.home.workflow": {
+    "message": "En el editor"
+  },
+  "forge.home.prints": {
+    "message": "Impresiones 3D"
+  },
+  "forge.home.model": {
+    "message": "Da forma a tu idea"
+  },
+  "forge.home.modelBody": {
+    "message": "Combina unión, diferencia e intersección en pilas booleanas que mantienen editables los objetos de origen. Perfecciona la forma con Extruir, Bisel y el pincel de agarre. Coloca detalles con el ajuste a vértices y puntos medios de aristas."
+  },
+  "forge.home.paint": {
+    "message": "Personaliza el acabado"
+  },
+  "forge.home.paintBody": {
+    "message": "Pinta en capas, protege detalles con máscaras de píxeles y mezcla materiales PBR. Usa pinceles procedurales, hornea la oclusión ambiental y trabaja sobre el modelo o en su atlas UV."
+  },
+  "forge.home.animate": {
+    "message": "Dale movimiento"
+  },
+  "forge.home.animateBody": {
+    "message": "Crea jerarquías de objetos y anima su posición, rotación y escala. Crea clips y edita fotogramas clave para dar vida a tus modelos."
+  },
+  "forge.home.export": {
+    "message": "Exporta tu trabajo"
+  },
+  "forge.home.exportBody": {
+    "message": "Exporta a motores de juego, renderizadores o herramientas de impresión 3D. Trabaja con GLB, OBJ, USDZ, STL y PNG, incluido GLB animado."
+  },
+  "forge.home.platformQ": {
+    "message": "¿Dónde puedo conseguir Forge?"
+  },
+  "forge.home.platformA": {
+    "message": "Forge está disponible para Windows y Linux y en el App Store para macOS y iPadOS. Próximamente en Android."
+  },
+  "forge.home.demoQ": {
+    "message": "¿Hay una demo para ordenador?"
+  },
+  "forge.home.demoA": {
+    "message": "Sí. Descarga la demo para Windows o Linux desde la página de escritorio. En la demo están desactivados el guardado, la exportación y las subidas públicas. Un pago único de 14,99 USD desbloquea ambas plataformas con instalaciones ilimitadas."
+  },
+  "forge.home.beginnerQ": {
+    "message": "¿Forge es una buena opción para iniciarse en 3D?"
+  },
+  "forge.home.beginnerA": {
+    "message": "Forge reúne los pasos esenciales del modelado en un espacio de trabajo claro. Empieza con formas sencillas y utiliza la ayuda contextual, el manual y los tutoriales de la comunidad."
+  },
+  "forge.home.shareQ": {
+    "message": "¿Dónde puedo compartir mis creaciones?"
+  },
+  "forge.home.shareA": {
+    "message": "Visita el foro para mostrar tus modelos en Showcase, plantear preguntas, compartir tutoriales y hablar con otros artistas de Forge."
+  },
+  "forge.home.title": {
+    "message": "Modelado 3D para Windows, Linux, Mac y iPad"
+  },
+  "forge.home.description": {
+    "message": "Denrim: Forge es un editor 3D multiplataforma para modelado low poly, edición UV, pintura y animación en Windows, Linux, Mac y iPad. Prueba la demo de escritorio."
+  },
+  "forge.home.bannerAlt": {
+    "message": "Denrim: Forge — Herramienta de modelado low poly"
+  },
+  "forge.home.eyebrow": {
+    "message": "Modelado y edición 3D multiplataforma"
+  },
+  "forge.home.headline": {
+    "message": "Crea algo"
+  },
+  "forge.home.headlineAccent": {
+    "message": "muy tuyo."
+  },
+  "forge.home.lead": {
+    "message": "Denrim: Forge reúne modelado 3D low poly, edición UV, pintura y animación en Windows, Linux, Mac y iPad. Crea accesorios para juegos, personajes y modelos para impresión 3D."
+  },
+  "forge.home.release16.badge": {
+    "message": "Forge 1.6"
+  },
+  "forge.home.release16.title": {
+    "message": "Novedades de Forge 1.6"
+  },
+  "forge.home.release16.summary": {
+    "message": "Operaciones booleanas no destructivas, pincel de agarre, pintura en capas, escenas y mucho más."
+  },
+  "forge.home.desktopRelease.badge": {
+    "message": "Nuevo: v{version}"
+  },
+  "forge.home.release1648.title": {
+    "message": "Simetría en tiempo real, Deslizar vértices y más"
+  },
+  "forge.home.release1648.summary": {
+    "message": "Simetría en tiempo real para el pincel de agarre, corte en bucle, Extruir, Inset, Compensación y Bisel. También puedes deslizar vértices y usar el pincel de agarre con subdivisión. Incluye correcciones."
+  },
+  "forge.home.get": {
+    "message": "Consigue Forge"
+  },
+  "forge.home.explore": {
+    "message": "Explorar la galería"
+  },
+  "forge.home.available": {
+    "message": "Ya disponible para Windows, Linux, Mac y iPad"
+  },
+  "forge.home.dragonFullSize": {
+    "message": "Ver a tamaño completo la captura del dragón pintado"
+  },
+  "forge.home.dragonAlt": {
+    "message": "Dragón verde pintado en Forge 1.6, con capas editables, ojos brillantes y controles de materiales PBR"
+  },
+  "forge.home.motionLabel": {
+    "message": "Hecho con Forge"
+  },
+  "forge.home.motionTag": {
+    "message": "Modela → pinta → anima"
+  },
+  "forge.home.videoLabel": {
+    "message": "Ver a RoboCat caminar, animado en Denrim: Forge"
+  },
+  "forge.home.motionTitle": {
+    "message": "Las grandes ideas empiezan con formas sencillas."
+  },
+  "forge.home.watch": {
+    "message": "Más vídeos"
+  },
+  "forge.home.downloadLabel": {
+    "message": "Empieza tu próximo proyecto"
+  },
+  "forge.home.downloadTitle": {
+    "message": "Consigue Denrim: Forge"
+  },
+  "forge.home.apple": {
+    "message": "Mac y iPad"
+  },
+  "forge.home.appleBody": {
+    "message": "Apps nativas con proyectos sincronizados en iCloud."
+  },
+  "forge.home.appstore": {
+    "message": "Descargar Denrim: Forge en el App Store"
+  },
+  "forge.home.desktop": {
+    "message": "Windows y Linux"
+  },
+  "forge.home.desktopBody": {
+    "message": "Demo gratuita · Desbloquea ambos por 14,99 USD"
+  },
+  "forge.home.desktopDownload": {
+    "message": "Descargar y desbloquear"
+  },
+  "forge.home.android": {
+    "message": "Android"
+  },
+  "forge.home.androidBody": {
+    "message": "Próximamente en Google Play"
+  },
+  "forge.home.soon": {
+    "message": "Próximamente"
+  },
+  "forge.home.releaseNews": {
+    "message": "Sigue las noticias de desarrollo y versiones"
+  },
+  "forge.home.galleryEyebrow": {
+    "message": "Hecho con Denrim: Forge"
+  },
+  "forge.home.galleryTitle": {
+    "message": "Pocos polígonos, muchas posibilidades"
+  },
+  "forge.home.showcase": {
+    "message": "Visitar Showcase"
+  },
+  "forge.home.filterLabel": {
+    "message": "Filtrar galería"
+  },
+  "forge.home.viewImage": {
+    "message": "Ver {image}"
+  },
+  "forge.home.galleryNote": {
+    "message": "Comparte tu próximo proyecto en el foro con la comunidad."
+  },
+  "forge.home.join": {
+    "message": "Únete a la comunidad"
+  },
+  "forge.home.videosEyebrow": {
+    "message": "Mira, aprende y crea"
+  },
+  "forge.home.videosTitle": {
+    "message": "Vídeos y tutoriales"
+  },
+  "forge.home.videosIntro": {
+    "message": "Mira Forge en acción, aprende técnicas y sigue los tutoriales de la comunidad."
+  },
+  "forge.home.watchOnYoutube": {
+    "message": "Ver en YouTube"
+  },
+  "forge.home.featureEyebrow": {
+    "message": "Una app, desde la primera forma hasta la pieza final"
+  },
+  "forge.home.featureTitle": {
+    "message": "Modela sin perder el ritmo"
+  },
+  "forge.home.manual": {
+    "message": "Explorar el manual"
+  },
+  "forge.home.communityEyebrow": {
+    "message": "Crear en comunidad"
+  },
+  "forge.home.communityTitle": {
+    "message": "Conoce a otros creadores"
+  },
+  "forge.home.communityBody": {
+    "message": "Muestra tus creaciones, haz preguntas y comparte técnicas. En el foro de Forge puedes intercambiar ideas sobre tus proyectos."
+  },
+  "forge.home.forum": {
+    "message": "Visitar el foro"
+  },
+  "forge.home.faqEyebrow": {
+    "message": "Información útil"
+  },
+  "forge.home.faq": {
+    "message": "¿Preguntas?"
+  },
+  "forge.home.support": {
+    "message": "Ponte en contacto"
+  },
+  "forge.home.manualShort": {
+    "message": "Manual"
+  },
+  "forge.home.forumShort": {
+    "message": "Foro"
+  },
+  "forge.home.privacy": {
+    "message": "Privacidad"
+  },
+  "forge.home.supportShort": {
+    "message": "Soporte"
+  },
+  "forge.home.imagePreview": {
+    "message": "Vista previa de la imagen"
+  },
+  "forge.home.close": {
+    "message": "Cerrar imagen"
+  }
+}

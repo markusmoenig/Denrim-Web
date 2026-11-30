@@ -1,0 +1,23 @@
+{
+  "item.label.News": {
+    "message": "Neuigkeiten"
+  },
+  "item.label.Gallery": {
+    "message": "Galerie"
+  },
+  "item.label.Videos": {
+    "message": "Videos"
+  },
+  "item.label.Features": {
+    "message": "Funktionen"
+  },
+  "item.label.Manual": {
+    "message": "Handbuch"
+  },
+  "item.label.Forum": {
+    "message": "Forum"
+  },
+  "item.label.Get Forge": {
+    "message": "Forge herunterladen"
+  }
+}

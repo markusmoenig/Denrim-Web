@@ -1,0 +1,23 @@
+{
+  "item.label.News": {
+    "message": "ニュース"
+  },
+  "item.label.Gallery": {
+    "message": "ギャラリー"
+  },
+  "item.label.Videos": {
+    "message": "動画"
+  },
+  "item.label.Features": {
+    "message": "機能"
+  },
+  "item.label.Manual": {
+    "message": "マニュアル"
+  },
+  "item.label.Forum": {
+    "message": "フォーラム"
+  },
+  "item.label.Get Forge": {
+    "message": "Forgeを入手"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "link.title.Community": {
+    "message": "커뮤니티"
+  },
+  "link.title.More": {
+    "message": "더 보기"
+  },
+  "link.item.label.Get Forge": {
+    "message": "Forge 받기"
+  },
+  "link.item.label.Manual": {
+    "message": "설명서"
+  },
+  "link.item.label.News": {
+    "message": "소식"
+  },
+  "link.item.label.Forum": {
+    "message": "포럼"
+  },
+  "link.item.label.Support": {
+    "message": "지원"
+  },
+  "link.item.label.Privacy Policy": {
+    "message": "개인정보 처리방침"
+  }
+}

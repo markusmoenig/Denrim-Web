@@ -1,0 +1,23 @@
+{
+  "item.label.News": {
+    "message": "动态"
+  },
+  "item.label.Gallery": {
+    "message": "作品库"
+  },
+  "item.label.Videos": {
+    "message": "视频"
+  },
+  "item.label.Features": {
+    "message": "功能"
+  },
+  "item.label.Manual": {
+    "message": "手册"
+  },
+  "item.label.Forum": {
+    "message": "论坛"
+  },
+  "item.label.Get Forge": {
+    "message": "获取 Forge"
+  }
+}

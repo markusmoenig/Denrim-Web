@@ -1,7 +1,7 @@
 import React from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
-import Translate from '@docusaurus/Translate';
+import Translate, {translate} from '@docusaurus/Translate';
 import styles from './index.module.css';
 import {platformVersions} from '../data/platformVersions';
 
@@ -10,7 +10,13 @@ const checkout = 'https://buy.polar.sh/polar_cl_QrGz36bGvv8ifkf4jbN3mmBdibK6NBND
 
 export default function Desktop() {
   return (
-    <Layout title="3D Modeling for Windows & Linux — Free Demo" description="Download Denrim: Forge, a 3D modeling and editing app for Windows and Linux. Try the free demo; unlock saving and exporting on both for $14.99. Unlimited installs." noFooter>
+    <Layout title={translate({
+      id: 'forge.desktop.metaTitle',
+      message: '3D Modeling for Windows & Linux — Free Demo',
+    })} description={translate({
+      id: 'forge.desktop.metaDescription',
+      message: 'Download Denrim: Forge, a 3D modeler for Windows and Linux. Try the free demo. Unlock saving and exporting on both for $14.99 with unlimited installs.',
+    })} noFooter>
       <main className={styles.home}>
         <section className={`${styles.section} ${styles.desktopHero}`}>
           <img src="/img/forge-icon.png" width="88" height="88" alt="" />
@@ -64,7 +70,7 @@ export default function Desktop() {
         </section>
         <footer className={styles.footer}>
           <Link className={styles.footerBrand} to="/">Denrim: Forge</Link>
-          <nav aria-label="Footer">
+          <nav aria-label={translate({id: 'forge.home.footerNav', message: 'Footer'})}>
             <Link to="/docs/denrim_forge/getting-started"><Translate id="forge.desktop.manual">Manual</Translate></Link>
             <a href="https://community.denrim.com"><Translate id="forge.desktop.forum">Forum</Translate></a>
             <Link to="/support"><Translate id="forge.desktop.support">Support</Translate></Link>

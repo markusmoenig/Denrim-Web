@@ -1,0 +1,353 @@
+{
+  "forge.desktop.metaTitle": {
+    "message": "Windows・Linux向け3Dモデリング — 無料デモ"
+  },
+  "forge.desktop.metaDescription": {
+    "message": "Windows・Linux向け3Dモデラー「Denrim: Forge」の無料デモをお試しください。14.99米ドルで両方のOSの保存と書き出し機能を有効にでき、インストール台数に制限はありません。"
+  },
+  "forge.desktop.eyebrow": {
+    "message": "デスクトップで作品づくり"
+  },
+  "forge.desktop.title": {
+    "message": "Windows・Linux版 Forge"
+  },
+  "forge.desktop.lead": {
+    "message": "無料デモをダウンロードして、Forgeのモデリングツールをお試しください。購入は1回で、両方のOSで利用できます。"
+  },
+  "forge.desktop.demo": {
+    "message": "デモをダウンロード"
+  },
+  "forge.desktop.buy": {
+    "message": "14.99米ドルで両方のOSに対応"
+  },
+  "forge.desktop.try": {
+    "message": "Forgeを無料で試す"
+  },
+  "forge.desktop.choose": {
+    "message": "ダウンロードを選ぶ"
+  },
+  "forge.desktop.limits": {
+    "message": "デモでは保存、書き出し、一般公開が無効です。以下のダウンロードはすべてx86-64（64ビットIntelまたはAMD）対応です。"
+  },
+  "forge.desktop.windowsInfo": {
+    "message": "ZIPをダウンロードし、展開してForgeを起動してください。"
+  },
+  "forge.desktop.windowsDownload": {
+    "message": "Windows版デモをダウンロード"
+  },
+  "forge.desktop.linuxInfo": {
+    "message": "Debian・Ubuntu用パッケージかポータブル版アーカイブを選んでください。"
+  },
+  "forge.desktop.debDownload": {
+    "message": "Linux版 .deb をダウンロード"
+  },
+  "forge.desktop.archiveDownload": {
+    "message": "Linux版 .tar.gz をダウンロード"
+  },
+  "forge.desktop.repository": {
+    "message": "すべてのダウンロードとSHA-256チェックサムをGitHubで確認"
+  },
+  "forge.desktop.full": {
+    "message": "製品版へ"
+  },
+  "forge.desktop.oneLicense": {
+    "message": "1つのライセンスで両方のOSに対応"
+  },
+  "forge.desktop.purchaseBody": {
+    "message": "インストール済みのデモで保存、書き出し、一般公開の機能を有効にできます。ライセンスはWindowsとLinuxの両方に対応し、インストール台数に制限はありません。"
+  },
+  "forge.desktop.activation": {
+    "message": "Polarで購入後、Forgeで「Demo — Unlock」を開き、ライセンスキーを入力して「Activate License」を選択してください。"
+  },
+  "forge.desktop.appleSeparate": {
+    "message": "Mac版とiPad版はApp Storeで別売りです。Android版は近日公開予定です。"
+  },
+  "forge.desktop.once": {
+    "message": "買い切り · インストール台数無制限"
+  },
+  "forge.desktop.checkout": {
+    "message": "デスクトップ版Forgeを有効化"
+  },
+  "forge.desktop.license": {
+    "message": "購入済みのライセンスを確認"
+  },
+  "forge.home.footerNav": {
+    "message": "フッター"
+  },
+  "forge.desktop.manual": {
+    "message": "マニュアル"
+  },
+  "forge.desktop.forum": {
+    "message": "フォーラム"
+  },
+  "forge.desktop.support": {
+    "message": "サポート"
+  },
+  "forge.desktop.privacy": {
+    "message": "プライバシー"
+  },
+  "forge.gallery.dragon": {
+    "message": "ドラゴンのペイント"
+  },
+  "forge.gallery.grab": {
+    "message": "つかみブラシ"
+  },
+  "forge.gallery.ogre": {
+    "message": "オーガのペイント"
+  },
+  "forge.gallery.chest": {
+    "message": "宝箱"
+  },
+  "forge.gallery.uv": {
+    "message": "車のUV編集"
+  },
+  "forge.gallery.castle": {
+    "message": "3Dプリントした城"
+  },
+  "forge.home.all": {
+    "message": "すべての作品"
+  },
+  "forge.home.models": {
+    "message": "モデル"
+  },
+  "forge.home.workflow": {
+    "message": "エディターの画面"
+  },
+  "forge.home.prints": {
+    "message": "3Dプリント"
+  },
+  "forge.home.model": {
+    "message": "アイデアを形に"
+  },
+  "forge.home.modelBody": {
+    "message": "和・差・積のブーリアン演算を重ねても、元のオブジェクトは編集できます。押し出し、ベベル、つかみブラシで形を整え、頂点とエッジ中点へのスナップで細部を配置できます。"
+  },
+  "forge.home.paint": {
+    "message": "表面を描く"
+  },
+  "forge.home.paintBody": {
+    "message": "レイヤーにペイントし、ピクセルマスクで細部を保護しながらPBRマテリアルを合成できます。プロシージャルブラシを使い、アンビエントオクルージョンをベイクして、モデル上やUVアトラスで作業できます。"
+  },
+  "forge.home.animate": {
+    "message": "モデルを動かす"
+  },
+  "forge.home.animateBody": {
+    "message": "オブジェクトの階層を組み、位置・回転・拡大率をアニメーション化できます。クリップを作成し、キーフレームを編集してモデルに動きを付けましょう。"
+  },
+  "forge.home.export": {
+    "message": "作品を書き出す"
+  },
+  "forge.home.exportBody": {
+    "message": "ゲームエンジンやレンダラー、3Dプリント用に書き出せます。GLB、OBJ、USDZ、STL、PNGのほか、アニメーション付きGLBにも対応しています。"
+  },
+  "forge.home.platformQ": {
+    "message": "Forgeはどこで入手できますか？"
+  },
+  "forge.home.platformA": {
+    "message": "ForgeはWindowsとLinuxで利用でき、macOS・iPadOS版はApp Storeで入手できます。Android版は近日公開予定です。"
+  },
+  "forge.home.demoQ": {
+    "message": "デスクトップ版のデモはありますか？"
+  },
+  "forge.home.demoA": {
+    "message": "はい。デスクトップ版ページからWindows版またはLinux版を入手できます。デモでは保存、書き出し、一般公開が無効です。14.99米ドルの買い切りで両方のOSの機能が有効になり、インストール台数に制限はありません。"
+  },
+  "forge.home.beginnerQ": {
+    "message": "Forgeは3D初心者にも向いていますか？"
+  },
+  "forge.home.beginnerA": {
+    "message": "モデリングの基本操作が1つの分かりやすい作業画面にまとまっています。簡単な形から始め、ツールのヘルプやマニュアル、コミュニティのチュートリアルを活用できます。"
+  },
+  "forge.home.shareQ": {
+    "message": "作品はどこで共有できますか？"
+  },
+  "forge.home.shareA": {
+    "message": "フォーラムのShowcaseでモデルを公開し、質問やチュートリアル、アイデアを他のForgeユーザーと共有できます。"
+  },
+  "forge.home.title": {
+    "message": "Windows・Linux・Mac・iPad向け3Dモデリング"
+  },
+  "forge.home.description": {
+    "message": "Denrim: Forgeは、Windows・Linux・Mac・iPadに対応したローポリモデリング、UV編集、ペイント、アニメーション用の3Dエディターです。デスクトップ版のデモをお試しください。"
+  },
+  "forge.home.bannerAlt": {
+    "message": "Denrim: Forge — ローポリモデリングツール"
+  },
+  "forge.home.eyebrow": {
+    "message": "クロスプラットフォームの3Dモデリング・編集"
+  },
+  "forge.home.headline": {
+    "message": "自分だけの"
+  },
+  "forge.home.headlineAccent": {
+    "message": "作品を作ろう。"
+  },
+  "forge.home.lead": {
+    "message": "Denrim: ForgeはWindows・Linux・Mac・iPadでローポリモデリング、UV編集、ペイント、アニメーションを楽しめるアプリです。ゲーム用の小物やキャラクター、3Dプリント用モデルを作れます。"
+  },
+  "forge.home.release16.badge": {
+    "message": "Forge 1.6"
+  },
+  "forge.home.release16.title": {
+    "message": "Forge 1.6の新機能"
+  },
+  "forge.home.release16.summary": {
+    "message": "非破壊ブーリアン、つかみブラシ、レイヤーペイント、シーンなど。"
+  },
+  "forge.home.desktopRelease.badge": {
+    "message": "新着 v{version}"
+  },
+  "forge.home.release1648.title": {
+    "message": "ライブ対称編集、頂点スライドなど"
+  },
+  "forge.home.release1648.summary": {
+    "message": "つかみブラシ、ループカット、押し出し、インセット、オフセット、ベベルにライブ対称が対応。頂点スライドや細分割対応のつかみブラシ、バグ修正も追加しました。"
+  },
+  "forge.home.get": {
+    "message": "Forgeを入手"
+  },
+  "forge.home.explore": {
+    "message": "ギャラリーを見る"
+  },
+  "forge.home.available": {
+    "message": "Windows・Linux・Mac・iPadで利用できます"
+  },
+  "forge.home.dragonFullSize": {
+    "message": "ドラゴンのペイント画面を原寸で表示"
+  },
+  "forge.home.dragonAlt": {
+    "message": "Forge 1.6でペイントした緑のドラゴン。編集可能なレイヤー、光る目、PBRマテリアルの設定が表示されています。"
+  },
+  "forge.home.motionLabel": {
+    "message": "Forgeで制作"
+  },
+  "forge.home.motionTag": {
+    "message": "モデリング → ペイント → アニメーション"
+  },
+  "forge.home.videoLabel": {
+    "message": "Denrim: Forgeでアニメーション化したRoboCatの歩行を見る"
+  },
+  "forge.home.motionTitle": {
+    "message": "大きなアイデアはシンプルな形から。"
+  },
+  "forge.home.watch": {
+    "message": "ほかの動画"
+  },
+  "forge.home.downloadLabel": {
+    "message": "次の作品づくりを始める"
+  },
+  "forge.home.downloadTitle": {
+    "message": "Denrim: Forgeを入手"
+  },
+  "forge.home.apple": {
+    "message": "Mac・iPad"
+  },
+  "forge.home.appleBody": {
+    "message": "ネイティブアプリ。iCloudでプロジェクトを同期できます。"
+  },
+  "forge.home.appstore": {
+    "message": "App StoreでDenrim: Forgeをダウンロード"
+  },
+  "forge.home.desktop": {
+    "message": "Windows・Linux"
+  },
+  "forge.home.desktopBody": {
+    "message": "無料デモ · 14.99米ドルで両方のOSに対応"
+  },
+  "forge.home.desktopDownload": {
+    "message": "ダウンロード・製品版の購入"
+  },
+  "forge.home.android": {
+    "message": "Android"
+  },
+  "forge.home.androidBody": {
+    "message": "Google Playで近日公開"
+  },
+  "forge.home.soon": {
+    "message": "近日公開"
+  },
+  "forge.home.releaseNews": {
+    "message": "開発とリリースのニュースを読む"
+  },
+  "forge.home.galleryEyebrow": {
+    "message": "Denrim: Forgeで制作"
+  },
+  "forge.home.galleryTitle": {
+    "message": "少ないポリゴンで広がる表現"
+  },
+  "forge.home.showcase": {
+    "message": "Showcaseを見る"
+  },
+  "forge.home.filterLabel": {
+    "message": "ギャラリーを絞り込む"
+  },
+  "forge.home.viewImage": {
+    "message": "{image}を表示"
+  },
+  "forge.home.galleryNote": {
+    "message": "次の作品ができたら、フォーラムで紹介しましょう。"
+  },
+  "forge.home.join": {
+    "message": "コミュニティに参加"
+  },
+  "forge.home.videosEyebrow": {
+    "message": "見て、学んで、作る"
+  },
+  "forge.home.videosTitle": {
+    "message": "動画・チュートリアル"
+  },
+  "forge.home.videosIntro": {
+    "message": "Forgeの操作を見ながらテクニックを学び、コミュニティのクリエイターと一緒に制作できます。"
+  },
+  "forge.home.watchOnYoutube": {
+    "message": "YouTubeで見る"
+  },
+  "forge.home.featureEyebrow": {
+    "message": "最初の形から完成まで、1つのアプリで"
+  },
+  "forge.home.featureTitle": {
+    "message": "制作の流れを止めずに"
+  },
+  "forge.home.manual": {
+    "message": "マニュアルを読む"
+  },
+  "forge.home.communityEyebrow": {
+    "message": "仲間と一緒に制作"
+  },
+  "forge.home.communityTitle": {
+    "message": "Forgeの仲間に出会う"
+  },
+  "forge.home.communityBody": {
+    "message": "作品の紹介、質問、テクニックの共有はForgeフォーラムへ。制作中のアイデアも気軽に相談できます。"
+  },
+  "forge.home.forum": {
+    "message": "フォーラムへ"
+  },
+  "forge.home.faqEyebrow": {
+    "message": "知っておきたいこと"
+  },
+  "forge.home.faq": {
+    "message": "よくある質問"
+  },
+  "forge.home.support": {
+    "message": "問い合わせる"
+  },
+  "forge.home.manualShort": {
+    "message": "マニュアル"
+  },
+  "forge.home.forumShort": {
+    "message": "フォーラム"
+  },
+  "forge.home.privacy": {
+    "message": "プライバシー"
+  },
+  "forge.home.supportShort": {
+    "message": "サポート"
+  },
+  "forge.home.imagePreview": {
+    "message": "画像プレビュー"
+  },
+  "forge.home.close": {
+    "message": "画像を閉じる"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "link.title.Community": {
+    "message": "Communauté"
+  },
+  "link.title.More": {
+    "message": "Plus"
+  },
+  "link.item.label.Get Forge": {
+    "message": "Obtenir Forge"
+  },
+  "link.item.label.Manual": {
+    "message": "Manuel"
+  },
+  "link.item.label.News": {
+    "message": "Actualités"
+  },
+  "link.item.label.Forum": {
+    "message": "Forum"
+  },
+  "link.item.label.Support": {
+    "message": "Assistance"
+  },
+  "link.item.label.Privacy Policy": {
+    "message": "Politique de confidentialité"
+  }
+}

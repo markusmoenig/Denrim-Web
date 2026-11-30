@@ -1,0 +1,26 @@
+{
+  "link.title.Community": {
+    "message": "コミュニティ"
+  },
+  "link.title.More": {
+    "message": "その他"
+  },
+  "link.item.label.Get Forge": {
+    "message": "Forgeを入手"
+  },
+  "link.item.label.Manual": {
+    "message": "マニュアル"
+  },
+  "link.item.label.News": {
+    "message": "ニュース"
+  },
+  "link.item.label.Forum": {
+    "message": "フォーラム"
+  },
+  "link.item.label.Support": {
+    "message": "サポート"
+  },
+  "link.item.label.Privacy Policy": {
+    "message": "プライバシーポリシー"
+  }
+}

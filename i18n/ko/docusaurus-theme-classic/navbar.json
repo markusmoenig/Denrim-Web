@@ -1,0 +1,23 @@
+{
+  "item.label.News": {
+    "message": "소식"
+  },
+  "item.label.Gallery": {
+    "message": "갤러리"
+  },
+  "item.label.Videos": {
+    "message": "동영상"
+  },
+  "item.label.Features": {
+    "message": "기능"
+  },
+  "item.label.Manual": {
+    "message": "설명서"
+  },
+  "item.label.Forum": {
+    "message": "포럼"
+  },
+  "item.label.Get Forge": {
+    "message": "Forge 받기"
+  }
+}

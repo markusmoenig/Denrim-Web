@@ -1,0 +1,26 @@
+{
+  "link.title.Community": {
+    "message": "社区"
+  },
+  "link.title.More": {
+    "message": "更多"
+  },
+  "link.item.label.Get Forge": {
+    "message": "获取 Forge"
+  },
+  "link.item.label.Manual": {
+    "message": "手册"
+  },
+  "link.item.label.News": {
+    "message": "动态"
+  },
+  "link.item.label.Forum": {
+    "message": "论坛"
+  },
+  "link.item.label.Support": {
+    "message": "支持"
+  },
+  "link.item.label.Privacy Policy": {
+    "message": "隐私政策"
+  }
+}

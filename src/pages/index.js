@@ -17,13 +17,13 @@ export default function Home() {
   const [selected, setSelected] = useState(null);
   const dialog = useRef(null);
   const gallery = [
-    {file: 'v1.6/dragon-painting.webp', name: 'Dragon painting', category: 'models'},
-    {file: 'v1.6/robocat-grab-brush.webp', name: 'Grab Brush', category: 'workflow'},
+    {file: 'v1.6/dragon-painting.webp', name: translate({id: 'forge.gallery.dragon', message: 'Dragon painting'}), category: 'models'},
+    {file: 'v1.6/robocat-grab-brush.webp', name: translate({id: 'forge.gallery.grab', message: 'Grab Brush'}), category: 'workflow'},
     {file: 'v1.6/robocat-modeling.webp', name: 'RoboCat', category: 'models'},
-    {file: 'v1.6/ogre-painting.webp', name: 'Ogre painting', category: 'models'},
-    {file: 'v1.6/treasure-chest.webp', name: 'Treasure chest', category: 'models'},
-    {file: 'v1.6/car-uv.webp', name: 'Car UV editing', category: 'workflow'},
-    {file: 'forge_castle_printed.jpg', name: 'Printed castle', category: 'prints'},
+    {file: 'v1.6/ogre-painting.webp', name: translate({id: 'forge.gallery.ogre', message: 'Ogre painting'}), category: 'models'},
+    {file: 'v1.6/treasure-chest.webp', name: translate({id: 'forge.gallery.chest', message: 'Treasure chest'}), category: 'models'},
+    {file: 'v1.6/car-uv.webp', name: translate({id: 'forge.gallery.uv', message: 'Car UV editing'}), category: 'workflow'},
+    {file: 'forge_castle_printed.jpg', name: translate({id: 'forge.gallery.castle', message: 'Printed castle'}), category: 'prints'},
   ];
   const filters = [['all', translate({
     id: 'forge.home.all',
@@ -106,7 +106,7 @@ export default function Home() {
         '@id': 'https://denrim.com/#forge',
         name: 'Denrim: Forge',
         url: 'https://denrim.com/',
-        description: 'Cross-platform 3D editing and low-poly modeling software with UV editing, texture painting, and object animation.',
+        description: translate({id: 'forge.home.description', message: 'Denrim: Forge is a cross-platform 3D editor for low-poly modeling, UV editing, painting, and animation on Windows, Linux, Mac, and iPad. Try the desktop demo.'}),
         applicationCategory: 'DesignApplication',
         operatingSystem: ['Windows', 'Linux', 'macOS', 'iPadOS'],
         image: 'https://denrim.com/img/screenshots/forge/v1.6/dragon-painting.webp',
@@ -268,10 +268,7 @@ export default function Home() {
           id: 'forge.home.filterLabel',
           message: 'Filter gallery'
         })}>{filters.map(([id, label]) => <button type="button" key={id} aria-pressed={filter === id} onClick={() => setFilter(id)}>{label}</button>)}</div>
-        <div className={styles.gallery}>{gallery.filter(item => filter === 'all' || item.category === filter).map(item => <button className={styles.galleryItem} key={item.file} onClick={() => openImage(item)} aria-label={`${translate({
-            id: 'forge.home.view',
-            message: 'View'
-          })} ${item.name}`}><div className={styles.imageWrap}><img src={`${media}${item.file}`} alt={item.name} loading="lazy" width="960" height="600" /><span aria-hidden="true">↗</span></div></button>)}</div>
+        <div className={styles.gallery}>{gallery.filter(item => filter === 'all' || item.category === filter).map(item => <button className={styles.galleryItem} key={item.file} onClick={() => openImage(item)} aria-label={translate({id: 'forge.home.viewImage', message: 'View {image}'}, {image: item.name})}><div className={styles.imageWrap}><img src={`${media}${item.file}`} alt={item.name} loading="lazy" width="960" height="600" /><span aria-hidden="true">↗</span></div></button>)}</div>
         <p className={styles.galleryNote}>{translate({
             id: 'forge.home.galleryNote',
             message: 'Your next project belongs here. Share what you make on the Forum.'

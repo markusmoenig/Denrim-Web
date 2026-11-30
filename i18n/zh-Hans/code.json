@@ -1,0 +1,353 @@
+{
+  "forge.desktop.metaTitle": {
+    "message": "Windows 和 Linux 版 3D 建模工具 — 免费试用"
+  },
+  "forge.desktop.metaDescription": {
+    "message": "下载适用于 Windows 和 Linux 的 3D 建模工具 Denrim: Forge，免费体验。支付 14.99 美元即可解锁两个平台的保存和导出功能，安装次数不限。"
+  },
+  "forge.desktop.eyebrow": {
+    "message": "在桌面端创作"
+  },
+  "forge.desktop.title": {
+    "message": "Windows 和 Linux 版 Forge"
+  },
+  "forge.desktop.lead": {
+    "message": "下载免费试用版，探索 Forge 的建模工具。只需购买一次，即可解锁两个平台。"
+  },
+  "forge.desktop.demo": {
+    "message": "下载试用版"
+  },
+  "forge.desktop.buy": {
+    "message": "14.99 美元解锁两个平台"
+  },
+  "forge.desktop.try": {
+    "message": "免费试用 Forge"
+  },
+  "forge.desktop.choose": {
+    "message": "选择下载版本"
+  },
+  "forge.desktop.limits": {
+    "message": "试用版不支持保存、导出或公开上传。以下下载均适用于 x86-64（64 位 Intel 或 AMD）电脑。"
+  },
+  "forge.desktop.windowsInfo": {
+    "message": "下载 ZIP 文件，解压后启动 Forge。"
+  },
+  "forge.desktop.windowsDownload": {
+    "message": "下载 Windows 试用版"
+  },
+  "forge.desktop.linuxInfo": {
+    "message": "选择 Debian/Ubuntu 软件包或便携版压缩包。"
+  },
+  "forge.desktop.debDownload": {
+    "message": "下载 Linux .deb"
+  },
+  "forge.desktop.archiveDownload": {
+    "message": "下载 Linux .tar.gz"
+  },
+  "forge.desktop.repository": {
+    "message": "在 GitHub 上查看全部下载和 SHA-256 校验值"
+  },
+  "forge.desktop.full": {
+    "message": "升级完整版"
+  },
+  "forge.desktop.oneLicense": {
+    "message": "一份许可证适用于两个平台"
+  },
+  "forge.desktop.purchaseBody": {
+    "message": "直接在已安装的试用版中解锁保存、导出和公开上传功能。桌面版许可证适用于 Windows 和 Linux，安装次数不限。"
+  },
+  "forge.desktop.activation": {
+    "message": "通过 Polar 购买后，在 Forge 中打开“Demo — Unlock”，输入许可证密钥并选择“Activate License”。"
+  },
+  "forge.desktop.appleSeparate": {
+    "message": "Mac 和 iPad 版本在 App Store 单独销售。Android 版即将推出。"
+  },
+  "forge.desktop.once": {
+    "message": "一次购买 · 安装次数不限"
+  },
+  "forge.desktop.checkout": {
+    "message": "解锁 Forge 桌面版"
+  },
+  "forge.desktop.license": {
+    "message": "已购买？查找许可证"
+  },
+  "forge.home.footerNav": {
+    "message": "页脚"
+  },
+  "forge.desktop.manual": {
+    "message": "手册"
+  },
+  "forge.desktop.forum": {
+    "message": "论坛"
+  },
+  "forge.desktop.support": {
+    "message": "支持"
+  },
+  "forge.desktop.privacy": {
+    "message": "隐私"
+  },
+  "forge.gallery.dragon": {
+    "message": "巨龙绘制"
+  },
+  "forge.gallery.grab": {
+    "message": "抓取笔刷"
+  },
+  "forge.gallery.ogre": {
+    "message": "食人魔绘制"
+  },
+  "forge.gallery.chest": {
+    "message": "宝箱"
+  },
+  "forge.gallery.uv": {
+    "message": "汽车 UV 编辑"
+  },
+  "forge.gallery.castle": {
+    "message": "3D 打印城堡"
+  },
+  "forge.home.all": {
+    "message": "全部作品"
+  },
+  "forge.home.models": {
+    "message": "模型"
+  },
+  "forge.home.workflow": {
+    "message": "编辑器内"
+  },
+  "forge.home.prints": {
+    "message": "3D 打印作品"
+  },
+  "forge.home.model": {
+    "message": "把创意变成模型"
+  },
+  "forge.home.modelBody": {
+    "message": "组合并集、差集和交集，构建可编辑的布尔运算堆栈，同时保留源物体的编辑能力。用挤压、斜角和抓取笔刷细化造型，再通过顶点和边中点吸附布置细节。"
+  },
+  "forge.home.paint": {
+    "message": "打造自己的材质"
+  },
+  "forge.home.paintBody": {
+    "message": "使用图层绘制、用像素蒙版保护细节，并混合 PBR 材质。添加程序化笔刷、烘焙环境光遮蔽，直接在模型或 UV 图集上操作。"
+  },
+  "forge.home.animate": {
+    "message": "让模型动起来"
+  },
+  "forge.home.animateBody": {
+    "message": "建立物体层级，对位置、旋转和缩放制作动画。创建动画片段、编辑关键帧，为模型赋予生命。"
+  },
+  "forge.home.export": {
+    "message": "导出作品"
+  },
+  "forge.home.exportBody": {
+    "message": "导出至游戏引擎、渲染器或 3D 打印流程。支持 GLB、OBJ、USDZ、STL 和 PNG，也可导出带动画的 GLB。"
+  },
+  "forge.home.platformQ": {
+    "message": "在哪里获取 Forge？"
+  },
+  "forge.home.platformA": {
+    "message": "Forge 已登陆 Windows 和 Linux，macOS 和 iPadOS 版可在 App Store 下载。Android 版即将推出。"
+  },
+  "forge.home.demoQ": {
+    "message": "有桌面试用版吗？"
+  },
+  "forge.home.demoA": {
+    "message": "有。请在桌面版页面下载 Windows 或 Linux 试用版。试用版不支持保存、导出或公开上传。一次支付 14.99 美元即可解锁两个平台，安装次数不限。"
+  },
+  "forge.home.beginnerQ": {
+    "message": "Forge 适合 3D 初学者吗？"
+  },
+  "forge.home.beginnerA": {
+    "message": "Forge 把建模的基本步骤集中到一个清晰的工作区。你可以从简单形状入手，借助工具内的情境帮助、手册和社区教程学习。"
+  },
+  "forge.home.shareQ": {
+    "message": "在哪里分享作品？"
+  },
+  "forge.home.shareA": {
+    "message": "在论坛的 Showcase 版块展示模型、提问、分享教程，并与其他 Forge 创作者交流。"
+  },
+  "forge.home.title": {
+    "message": "适用于 Windows、Linux、Mac 和 iPad 的 3D 建模工具"
+  },
+  "forge.home.description": {
+    "message": "Denrim: Forge 是一款适用于 Windows、Linux、Mac 和 iPad 的跨平台 3D 编辑器，支持低多边形建模、UV 编辑、绘制和动画。欢迎体验桌面试用版。"
+  },
+  "forge.home.bannerAlt": {
+    "message": "Denrim: Forge — 低多边形建模工具"
+  },
+  "forge.home.eyebrow": {
+    "message": "跨平台 3D 建模与编辑"
+  },
+  "forge.home.headline": {
+    "message": "创作属于你的"
+  },
+  "forge.home.headlineAccent": {
+    "message": "独特作品。"
+  },
+  "forge.home.lead": {
+    "message": "在 Windows、Linux、Mac 和 iPad 上用 Denrim: Forge 进行低多边形 3D 建模、UV 编辑、绘制和动画制作，创作游戏道具、可爱角色和适合 3D 打印的模型。"
+  },
+  "forge.home.release16.badge": {
+    "message": "Forge 1.6"
+  },
+  "forge.home.release16.title": {
+    "message": "探索 Forge 1.6 的新功能"
+  },
+  "forge.home.release16.summary": {
+    "message": "非破坏性布尔运算、抓取笔刷、图层绘制、场景及更多功能。"
+  },
+  "forge.home.desktopRelease.badge": {
+    "message": "新版本 v{version}"
+  },
+  "forge.home.release1648.title": {
+    "message": "实时对称、顶点滑移及更多"
+  },
+  "forge.home.release1648.summary": {
+    "message": "抓取笔刷、循环切割、挤压、内插、偏移和斜角支持实时对称。还包括顶点滑移、细分状态下使用抓取笔刷，以及错误修复。"
+  },
+  "forge.home.get": {
+    "message": "获取 Forge"
+  },
+  "forge.home.explore": {
+    "message": "浏览作品库"
+  },
+  "forge.home.available": {
+    "message": "现已支持 Windows、Linux、Mac 和 iPad"
+  },
+  "forge.home.dragonFullSize": {
+    "message": "查看巨龙绘制截图的原始尺寸"
+  },
+  "forge.home.dragonAlt": {
+    "message": "用 Forge 1.6 绘制的绿色巨龙，有一双发光的眼睛，并展示了可编辑的绘制图层和 PBR 材质控件"
+  },
+  "forge.home.motionLabel": {
+    "message": "用 Forge 创作"
+  },
+  "forge.home.motionTag": {
+    "message": "建模 → 绘制 → 动画"
+  },
+  "forge.home.videoLabel": {
+    "message": "观看使用 Denrim: Forge 制作的 RoboCat 行走动画"
+  },
+  "forge.home.motionTitle": {
+    "message": "好创意从简单的形状开始。"
+  },
+  "forge.home.watch": {
+    "message": "更多视频"
+  },
+  "forge.home.downloadLabel": {
+    "message": "开启下一个项目"
+  },
+  "forge.home.downloadTitle": {
+    "message": "获取 Denrim: Forge"
+  },
+  "forge.home.apple": {
+    "message": "Mac 和 iPad"
+  },
+  "forge.home.appleBody": {
+    "message": "原生应用，项目可通过 iCloud 同步。"
+  },
+  "forge.home.appstore": {
+    "message": "在 App Store 下载 Denrim: Forge"
+  },
+  "forge.home.desktop": {
+    "message": "Windows 和 Linux"
+  },
+  "forge.home.desktopBody": {
+    "message": "免费试用 · 14.99 美元解锁两个平台"
+  },
+  "forge.home.desktopDownload": {
+    "message": "下载并解锁"
+  },
+  "forge.home.android": {
+    "message": "Android"
+  },
+  "forge.home.androidBody": {
+    "message": "即将登陆 Google Play"
+  },
+  "forge.home.soon": {
+    "message": "即将推出"
+  },
+  "forge.home.releaseNews": {
+    "message": "关注开发动态和版本消息"
+  },
+  "forge.home.galleryEyebrow": {
+    "message": "使用 Denrim: Forge 创作"
+  },
+  "forge.home.galleryTitle": {
+    "message": "少量多边形，丰富可能性"
+  },
+  "forge.home.showcase": {
+    "message": "浏览 Showcase"
+  },
+  "forge.home.filterLabel": {
+    "message": "筛选作品库"
+  },
+  "forge.home.viewImage": {
+    "message": "查看{image}"
+  },
+  "forge.home.galleryNote": {
+    "message": "欢迎在论坛分享你的下一个项目。"
+  },
+  "forge.home.join": {
+    "message": "加入社区"
+  },
+  "forge.home.videosEyebrow": {
+    "message": "观看、学习、创作"
+  },
+  "forge.home.videosTitle": {
+    "message": "视频与教程"
+  },
+  "forge.home.videosIntro": {
+    "message": "观看 Forge 的实际操作，学习新技巧，并跟随社区创作者一起练习。"
+  },
+  "forge.home.watchOnYoutube": {
+    "message": "在 YouTube 上观看"
+  },
+  "forge.home.featureEyebrow": {
+    "message": "从初始形状到成品，一款应用完成"
+  },
+  "forge.home.featureTitle": {
+    "message": "保持创作节奏"
+  },
+  "forge.home.manual": {
+    "message": "阅读手册"
+  },
+  "forge.home.communityEyebrow": {
+    "message": "与社区一起创作"
+  },
+  "forge.home.communityTitle": {
+    "message": "结识其他创作者"
+  },
+  "forge.home.communityBody": {
+    "message": "展示作品、提出问题、分享技巧。欢迎在 Forge 论坛与其他创作者交流项目心得。"
+  },
+  "forge.home.forum": {
+    "message": "访问论坛"
+  },
+  "forge.home.faqEyebrow": {
+    "message": "实用信息"
+  },
+  "forge.home.faq": {
+    "message": "常见问题"
+  },
+  "forge.home.support": {
+    "message": "联系我们"
+  },
+  "forge.home.manualShort": {
+    "message": "手册"
+  },
+  "forge.home.forumShort": {
+    "message": "论坛"
+  },
+  "forge.home.privacy": {
+    "message": "隐私"
+  },
+  "forge.home.supportShort": {
+    "message": "支持"
+  },
+  "forge.home.imagePreview": {
+    "message": "图片预览"
+  },
+  "forge.home.close": {
+    "message": "关闭图片"
+  }
+}

@@ -149,7 +149,16 @@ const config = {
   // may want to replace "en" with "zh-Hans".
   i18n: {
     defaultLocale: "en",
-    locales: ["en"],
+    locales: ["en", "de", "es", "fr", "ja", "ko", "zh-Hans"],
+    localeConfigs: {
+      en: {label: "English"},
+      de: {label: "Deutsch"},
+      es: {label: "Español"},
+      fr: {label: "Français"},
+      ja: {label: "日本語"},
+      ko: {label: "한국어"},
+      "zh-Hans": {label: "简体中文"},
+    },
   },
 
   headTags: [
@@ -215,6 +224,7 @@ const config = {
           { href: "https://community.denrim.com", label: "Forum", position: "right", className: "forge-community-link" },
           { href: "https://discord.gg/PYknqQ2RBD", label: "Discord", position: "right", className: "forge-community-link" },
           { to: "/#get-forge", label: "Get Forge", position: "right", className: "forge-download-link" },
+          { type: "localeDropdown", position: "right" },
         ],
       },
       footer: {

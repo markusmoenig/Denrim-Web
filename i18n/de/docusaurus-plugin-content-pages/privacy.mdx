@@ -1,0 +1,86 @@
+---
+title: Datenschutzerklärung
+description: Wie Denrim mit deinen Daten umgeht und deine Privatsphäre schützt.
+---
+
+# Datenschutzerklärung
+
+_Zuletzt aktualisiert am 20. Oktober 2026_
+
+Denrim ist darauf ausgelegt, deine kreativen Arbeiten lokal auf deinen Geräten zu speichern. Diese Erklärung beschreibt, welche Daten wir erheben, wofür wir sie verwenden und welche Möglichkeiten du hast.
+
+**Geltungsbereich nach Plattform:** Die Versionen aus dem Apple App Store verwenden Apple iCloud und CloudKit für ihre Cloud-Funktionen. Die Google-Anmeldung und Supabase kommen bei der optionalen öffentlichen Bibliothek der Rust-Versionen für Windows, Linux und Android zum Einsatz. Die Versionen aus dem Apple App Store verwenden diese Dienste nicht.
+
+## Welche Daten wir erheben
+
+- **App-Daten:** Projekte und Exporte bleiben auf deinem Gerät oder in deinem eigenen iCloud-Speicher, sofern du sie nicht über eine öffentliche Bibliothek teilst. Die öffentliche Rust-Bibliothek wird weiter unten gesondert beschrieben.
+- **Absturzberichte (optional):** Wenn du in deinem Betriebssystem der Weitergabe von Diagnosedaten zustimmst, kann Apple uns anonymisierte Absturzdaten zur Verbesserung der Stabilität bereitstellen.
+- **Support-Nachrichten:** Wenn du uns kontaktierst, erhalten wir die von dir übermittelten Informationen, etwa deine E-Mail-Adresse und den Inhalt deiner Nachricht, um dir zu antworten.
+
+## Wofür wir Daten verwenden
+
+- Die Leistung und Stabilität der App erhalten und verbessern.
+- Supportanfragen beantworten.
+- Grundlegende aggregierte Kennzahlen aus dem App Store auswerten, zum Beispiel Installationen.
+
+## Speicherung und Aufbewahrung
+
+- Deine unveröffentlichten Dateien bleiben auf deinem Gerät oder in deinem iCloud-Konto. Dateien, die du veröffentlichst, werden über die ausgewählte öffentliche Bibliothek geteilt.
+- Übermittelte Absturzdiagnosen werden von Apple aufbewahrt und uns in aggregierter Form bereitgestellt.
+- Support-E-Mails werden so lange aufbewahrt, wie es für die Bearbeitung deiner Anfrage erforderlich ist.
+
+## Weitergabe
+
+Wir verkaufen oder vermieten deine Daten nicht. In begrenztem Umfang können wir Daten an folgende Stellen weitergeben:
+
+- **Plattformanbieter** (Apple und Google Play) für Vertrieb, Zahlungen und Plattformdiagnosen.
+- **Dienstleister** für Support oder Hosting, die an Vertraulichkeits- und Datenschutzbedingungen gebunden sind.
+
+## Optionale öffentliche Rust-Bibliothek (Windows, Linux und Android)
+
+Dieser Abschnitt gilt für die öffentliche Rust-Bibliothek unter Windows, Linux und Android. Die Nutzung von iCloud und CloudKit durch die Versionen aus dem Apple App Store ändert sich dadurch nicht.
+
+### Anmeldung und Kontodaten
+
+Zum Durchsuchen und Herunterladen öffentlicher Projekte ist kein Konto erforderlich. Zum Veröffentlichen musst du dich anmelden. Bei der Google-Anmeldung werden grundlegende Identitätsdaten an Supabase, unseren Authentifizierungsanbieter, übermittelt. Dazu gehören dein Name, deine E-Mail-Adresse, Profilinformationen und deine Kontokennung. Wir verwenden diese Angaben, um veröffentlichende Personen zu identifizieren, Uploads ihren Konten zuzuordnen und Dienstlimits durchzusetzen. Forge fordert keinen Zugriff auf deine Google-E-Mails oder -Dateien an.
+
+Deine Anmelde-E-Mail-Adresse erscheint nur dann im Bibliothekseintrag, wenn du sie selbst in die veröffentlichten Inhalte einfügst. Beim Abmelden in der Rust-App wird die Sitzung im Arbeitsspeicher verworfen. Dein Konto und deine Veröffentlichungen bleiben bestehen.
+
+### Öffentliche Uploads
+
+Es wird nichts automatisch hochgeladen. Wenn du ein Projekt veröffentlichst, speichert Supabase das Projektpaket und die enthaltenen Dateien sowie Vorschaubild, Titel, Autorenname, Beschreibung, Tags, Nutzungsbedingungen und Veröffentlichungsinformationen. Veröffentlichte Dateien und Eintragsdaten können auch ohne Anmeldung öffentlich heruntergeladen werden. Veröffentliche keine privaten Informationen oder Inhalte, die du nicht teilen darfst.
+
+Die Rust-Bibliothek dient ausschließlich dem öffentlichen Teilen. Sie bietet weder privaten Cloud-Speicher noch Cloud-Backups. Wir verwenden hochgeladene Daten, um Einträge anzuzeigen und die von dir geteilten Projekte bereitzustellen.
+
+### Entfernen von Uploads und Löschen des Kontos
+
+Du kannst deine eigenen Uploads über die Bibliothek entfernen. Dabei wird der Eintrag zurückgezogen und die gehosteten Dateien werden nach Abschluss des Löschvorgangs entfernt. Schlägt eine Übertragung oder Löschung fehl, kannst du die Bereinigung in der App erneut versuchen. Bereits von anderen heruntergeladene Kopien können dadurch nicht zurückgerufen werden.
+
+Wähle in den Anmeldeoptionen der öffentlichen Bibliothek [Bibliothekskonto löschen](/account-deletion) oder rufe die [Seite zur Kontolöschung](/account-deletion) direkt auf. Dort kannst du die Löschung deines Veröffentlichungskontos und der zugehörigen Uploads beantragen. Du kannst dich auch an privacy@denrim.com wenden. Durch das Abmelden allein wird kein Löschantrag gestellt.
+
+### Dienstleister
+
+Wir verwenden Google zur Anmeldung und Supabase zur Authentifizierung, Datenbankspeicherung und öffentlichen Dateibereitstellung. Informationen zum Umgang mit Dienst- und Authentifizierungsdaten findest du in der [Datenschutzerklärung von Google](https://policies.google.com/privacy) und der [Datenschutzerklärung von Supabase](https://supabase.com/privacy). Die obigen Angaben zur öffentlichen Freigabe gelten nur bei Nutzung dieser optionalen Rust-Bibliothek.
+
+## Netzwerkdienste und lokale Diagnosen unter Android
+
+Android-Projekte, Exporte, Wiederherstellungskopien und das lokale Absturzprotokoll bleiben auf dem Gerät, solange du sie nicht teilst oder exportierst. Forge lädt das lokale Absturzprotokoll nicht automatisch hoch und enthält keine SDKs für Werbung oder verhaltensbezogene Analysen. Google Play kann plattformeigene Vertriebs- und Stabilitätsberichte bereitstellen.
+
+Beim Durchsuchen öffentlicher Projekte werden Anfragen an Supabase gesendet. Beim Durchsuchen und Herunterladen von Poly Haven-Materialien werden Anfragen an Poly Haven und dessen Inhaltsanbieter gesendet. Um ihre Dienste bereitzustellen, erhalten diese Anbieter Verbindungsdaten wie deine IP-Adresse und die angeforderten Ressourcen. Projektinhalte werden nicht an Poly Haven übermittelt. Auf Dateien, die du über die Android-Dateiauswahl auswählst, wird nur für den angeforderten Import oder Export zugegriffen. Forge fordert keinen umfassenden Speicherzugriff an.
+
+## Kinder
+
+Denrim richtet sich nicht an Kinder unter 13 Jahren. Wir erheben nicht wissentlich personenbezogene Daten von Kindern.
+
+## Deine Möglichkeiten
+
+- Wenn du keine Absturzdaten senden möchtest, deaktiviere die Weitergabe von Diagnosedaten in den Systemeinstellungen.
+- Wende dich an uns, um die Löschung von Supportkorrespondenz zu beantragen.
+
+## Änderungen
+
+Wir können diese Erklärung aktualisieren. Bei wesentlichen Änderungen passen wir das oben genannte Datum an und weisen in der App oder auf der Website darauf hin.
+
+## Kontakt
+
+Bei Fragen zum Datenschutz wende dich an privacy@denrim.com.
