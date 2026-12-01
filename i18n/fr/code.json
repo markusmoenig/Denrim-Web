@@ -197,20 +197,8 @@
   "forge.home.release1666.title": {
     "message": "Nouveautés"
   },
-  "forge.home.release1666.selectPath": {
-    "message": "Utilisez Sélectionner un chemin pour sélectionner un trajet entre deux sommets, arêtes ou faces du même maillage."
-  },
-  "forge.home.release1666.mergeAndBevel": {
-    "message": "Fusionnez les sommets au premier sommet sélectionné, au centre ou au dernier sommet sélectionné. Le biseau d’arêtes arrondit désormais les angles des contours ouverts tout en préservant l’ouverture."
-  },
-  "forge.home.release1666.interface": {
-    "message": "Ajustez l’échelle de l’interface de 70 % à 100 %. Les barres d’outils personnalisées affichent davantage de commandes sur les écrans étroits et placent les outils supplémentaires dans le menu de débordement."
-  },
-  "forge.home.release1666.trackpad": {
-    "message": "Zoomez plus fluidement en pinçant les doigts sur un trackpad physique connecté à l’iPad."
-  },
-  "forge.home.release1666.bugFixes": {
-    "message": "Corrections générales de bugs."
+  "forge.home.release1666.summary": {
+    "message": "Sélectionner un chemin trouve un trajet entre deux sommets, arêtes ou faces du même maillage. Fusionnez les sommets au premier, au centre ou au dernier, et arrondissez les angles des contours en préservant les ouvertures. Profitez aussi d’une interface réglable de 70 à 100 %, de barres compactes avec menu de débordement, du zoom par pincement plus fluide sur le trackpad de l’iPad et de corrections de bugs."
   },
   "forge.home.get": {
     "message": "Obtenir Forge"

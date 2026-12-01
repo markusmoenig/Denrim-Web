@@ -197,20 +197,8 @@
   "forge.home.release1666.title": {
     "message": "Das ist neu"
   },
-  "forge.home.release1666.selectPath": {
-    "message": "Wähle mit „Pfad auswählen“ einen Pfad zwischen zwei Scheitelpunkten, Kanten oder Flächen desselben Meshs."
-  },
-  "forge.home.release1666.mergeAndBevel": {
-    "message": "Führe Scheitelpunkte am zuerst ausgewählten Punkt, in der Mitte oder am zuletzt ausgewählten Punkt zusammen. Die Kantenfase rundet jetzt die Ecken offener Ränder ab und erhält dabei die Öffnung."
-  },
-  "forge.home.release1666.interface": {
-    "message": "Passe die Oberflächenskalierung von 70 % bis 100 % an. Angepasste Symbolleisten zeigen auf schmalen Bildschirmen mehr Steuerelemente und verschieben weitere Werkzeuge ins Überlaufmenü."
-  },
-  "forge.home.release1666.trackpad": {
-    "message": "Zoome auf dem iPad flüssiger mit der Zwei-Finger-Geste auf einem angeschlossenen Trackpad."
-  },
-  "forge.home.release1666.bugFixes": {
-    "message": "Allgemeine Fehlerbehebungen."
+  "forge.home.release1666.summary": {
+    "message": "Mit „Pfad auswählen“ findest du einen Pfad zwischen zwei Scheitelpunkten, Kanten oder Flächen desselben Meshs. Führe Scheitelpunkte am ersten oder letzten ausgewählten Punkt oder in der Mitte zusammen und runde Randkanten ab, ohne Öffnungen zu schließen. Dazu kommen 70–100 % Oberflächenskalierung, kompakte Symbolleisten mit Überlaufmenü, flüssigerer Trackpad-Pinch-Zoom auf dem iPad und Fehlerbehebungen."
   },
   "forge.home.get": {
     "message": "Forge herunterladen"

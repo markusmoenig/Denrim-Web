@@ -197,20 +197,8 @@
   "forge.home.release1666.title": {
     "message": "Novedades"
   },
-  "forge.home.release1666.selectPath": {
-    "message": "Usa Seleccionar ruta para elegir un camino entre dos vértices, aristas o caras de la misma malla."
-  },
-  "forge.home.release1666.mergeAndBevel": {
-    "message": "Fusiona vértices en el primero seleccionado, en el centro o en el último seleccionado. El bisel de aristas ahora redondea las esquinas de los bordes abiertos y conserva la abertura."
-  },
-  "forge.home.release1666.interface": {
-    "message": "Ajusta la escala de la interfaz del 70 % al 100 %. Las barras de herramientas personalizadas muestran más controles en pantallas estrechas y llevan las herramientas adicionales al menú de desbordamiento."
-  },
-  "forge.home.release1666.trackpad": {
-    "message": "Amplía o reduce la vista con mayor fluidez mediante el gesto de pellizcar en un trackpad físico del iPad."
-  },
-  "forge.home.release1666.bugFixes": {
-    "message": "Correcciones generales de errores."
+  "forge.home.release1666.summary": {
+    "message": "Seleccionar ruta encuentra un camino entre dos vértices, aristas o caras de la misma malla. Fusiona vértices en el primero, el centro o el último, y redondea las esquinas de los bordes sin cerrar las aberturas. Incluye escala de interfaz del 70 al 100 %, barras de herramientas compactas con menú de desbordamiento, zoom más fluido al pellizcar en el trackpad del iPad y correcciones de errores."
   },
   "forge.home.get": {
     "message": "Consigue Forge"

@@ -157,28 +157,10 @@ export default function Home() {
               <strong>{translate({
                 id: 'forge.home.release1666.title', message: 'What’s new'
               })}</strong>
-              <ul className={styles.releasePoints}>
-                <li>{translate({
-                  id: 'forge.home.release1666.selectPath',
-                  message: 'Use Select Path to select a route between two vertices, edges, or faces on the same mesh.'
-                })}</li>
-                <li>{translate({
-                  id: 'forge.home.release1666.mergeAndBevel',
-                  message: 'Merge vertices at the first selection, the center, or the last selection. Edge Bevel now rounds the corners of open rims while keeping the opening intact.'
-                })}</li>
-                <li>{translate({
-                  id: 'forge.home.release1666.interface',
-                  message: 'Adjust Interface Scale from 70% to 100%. Customized toolbars fit more controls on narrow screens and put extra tools in the overflow menu.'
-                })}</li>
-                <li>{translate({
-                  id: 'forge.home.release1666.trackpad',
-                  message: 'Pinch to zoom more smoothly with a hardware trackpad on iPad.'
-                })}</li>
-                <li>{translate({
-                  id: 'forge.home.release1666.bugFixes',
-                  message: 'General bug fixes.'
-                })}</li>
-              </ul>
+              <span>{translate({
+                id: 'forge.home.release1666.summary',
+                message: 'Select Path finds a route between two vertices, edges, or faces on one mesh. Merge vertices at First, Center, or Last, and round rim corners with Edge Bevel while keeping openings intact. The update also brings 70–100% interface scaling, toolbar overflow on narrow screens, smoother iPad trackpad pinch-to-zoom, and bug fixes.'
+              })}</span>
             </div>
           </div>
           <div className={styles.actions}><a className={styles.primary} href="#get-forge">{translate({
